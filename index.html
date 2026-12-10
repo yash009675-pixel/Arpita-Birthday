@@ -1,86 +1,37 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090b19">
-  <meta name="description" content="A little world made especially for Arpita.">
-  <title>A Little World for Arpita ✦</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#b9d6d7"><meta name="description" content="A magical birthday adventure made for Arpita.">
+<title>Arpita's Little Skyworld ✦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar"><a class="wordmark" href="#" aria-label="Start over">little<span>world</span><i>✦</i></a><div class="progress-wrap"><span id="progressLabel">A little adventure</span><div class="progress-track"><i id="progressBar"></i></div></div><button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">♫ <span>Sound off</span></button></header>
-  <main>
-    <section class="screen active" id="welcome" data-step="0">
-      <div class="welcome-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="moon"></div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><span class="floating-note n1">a</span><span class="floating-note n2">♡</span></div>
-      <div class="eyebrow"><span></span> A WORLD MADE JUST FOR YOU <span></span></div>
-      <h1>Hey, <em>Arpita.</em><br>There's a little<br>something for you.</h1>
-      <p class="intro-copy">Not just a birthday wish. A tiny adventure, with a few things hidden along the way.</p>
-      <button class="primary-btn" id="beginBtn">Step inside <b>↗</b></button>
-      <div class="bottom-hint">TAKE YOUR TIME · THIS IS YOUR LITTLE WORLD</div>
-    </section>
-
-    <section class="screen" id="stars" data-step="1">
-      <div class="section-kicker">CHAPTER 01 <span>·</span> THE NIGHT SKY</div>
-      <h2>Before we begin,<br><em>find your three stars.</em></h2>
-      <p class="section-copy">There are three little stars hiding around this sky. Tap each one to light up the path.</p>
-      <div class="star-field" id="starField" aria-label="Find three hidden stars">
-        <button class="hidden-star star-one" data-star="1" aria-label="Hidden star">✦</button><button class="hidden-star star-two" data-star="2" aria-label="Hidden star">✧</button><button class="hidden-star star-three" data-star="3" aria-label="Hidden star">✦</button>
-        <span class="sky-label label-a">somewhere in the quiet</span><span class="sky-label label-b">look a little closer</span><span class="sky-label label-c">you found me?</span>
-      </div>
-      <div class="star-counter"><span id="starCount">0</span> / 3 STARS FOUND</div>
-      <button class="primary-btn hidden" id="starsContinue">The path is glowing <b>→</b></button>
-    </section>
-
-    <section class="screen" id="memories" data-step="2">
-      <div class="section-kicker">CHAPTER 02 <span>·</span> LITTLE MOMENTS</div>
-      <h2>A gallery of<br><em>little things.</em></h2>
-      <p class="section-copy">Some moments deserve their own little frame. Add your favourite photos here and tap a frame to see it bigger.</p>
-      <label class="upload-btn">＋ Add photos<input id="photoInput" type="file" accept="image/*" multiple></label>
-      <div class="memory-grid" id="memoryGrid">
-        <button class="memory-tile tile-quote" data-note="The smallest moments often become the biggest memories."><span>01</span><strong>Little<br>moments</strong><small>tap to open ↗</small></button>
-        <button class="memory-tile tile-quote" data-note="A favourite laugh, a random conversation, a day you wish could repeat."><span>02</span><strong>Things<br>to remember</strong><small>tap to open ↗</small></button>
-        <button class="memory-tile tile-quote" data-note="This space is for the memories that make you smile without even trying."><span>03</span><strong>Our kind<br>of magic</strong><small>tap to open ↗</small></button>
-      </div>
-      <button class="text-btn" id="memoriesContinue">Keep wandering <span>→</span></button>
-    </section>
-
-    <section class="screen" id="puzzle" data-step="3">
-      <div class="section-kicker">CHAPTER 03 <span>·</span> A TINY RIDDLE</div>
-      <div class="puzzle-card"><div class="puzzle-icon">☾</div><div class="eyebrow">ONE LITTLE QUESTION</div><h2>What makes a day<br><em>feel special?</em></h2><p>Pick the answer that feels right. No pressure, just a little game.</p><div class="answer-list"><button class="answer" data-answer="a"><span>A</span> A perfect plan</button><button class="answer" data-answer="b"><span>B</span> The people in it</button><button class="answer" data-answer="c"><span>C</span> A big surprise</button></div><p class="answer-feedback" id="answerFeedback" aria-live="polite"></p></div>
-      <button class="primary-btn hidden" id="puzzleContinue">I knew you'd get it <b>→</b></button>
-    </section>
-
-    <section class="screen" id="cake" data-step="4">
-      <div class="section-kicker">CHAPTER 04 <span>·</span> MAKE A WISH</div>
-      <h2>One wish.<br><em>All yours.</em></h2><p class="section-copy">Tap the candles to make them glow, then make a wish and blow them out.</p>
-      <div class="cake-stage"><div class="candle-row"><button class="candle lit" aria-label="Candle 1"><i></i></button><button class="candle lit" aria-label="Candle 2"><i></i></button><button class="candle lit" aria-label="Candle 3"><i></i></button></div><div class="cake-top"></div><div class="cake-body"><div class="icing"></div><div class="sprinkles">✦　·　✧　·　✦</div></div><div class="cake-plate"></div></div>
-      <div class="wish-actions"><button class="secondary-btn" id="wishBtn">I made a wish ✨</button><button class="primary-btn hidden" id="blowBtn">Blow out candles <b>♡</b></button></div><p class="wish-message" id="wishMessage"></p>
-    </section>
-
-    <section class="screen" id="letters" data-step="5">
-      <div class="section-kicker">CHAPTER 05 <span>·</span> OPEN WHENEVER</div>
-      <h2>A few words,<br><em>just for you.</em></h2><p class="section-copy">Choose an envelope. Each one has a little note waiting inside.</p>
-      <div class="envelope-grid">
-        <button class="envelope" data-letter="0"><span class="envelope-stamp">✦</span><span class="envelope-flap"></span><strong>For your smile</strong><small>OPEN ME ↗</small></button>
-        <button class="envelope" data-letter="1"><span class="envelope-stamp">♡</span><span class="envelope-flap"></span><strong>A little reminder</strong><small>OPEN ME ↗</small></button>
-        <button class="envelope" data-letter="2"><span class="envelope-stamp">✧</span><span class="envelope-flap"></span><strong>For the year ahead</strong><small>OPEN ME ↗</small></button>
-      </div>
-      <div class="letter-progress"><span id="letterCount">0</span> / 3 NOTES OPENED</div>
-      <button class="primary-btn hidden" id="lettersContinue">One last thing <b>→</b></button>
-    </section>
-
-    <section class="screen" id="finale" data-step="6">
-      <div class="finale-curtain curtain-left"></div><div class="finale-curtain curtain-right"></div>
-      <div class="finale-content"><div class="finale-stars">✦　✧　✦</div><div class="eyebrow">AND NOW, THE MOMENT</div><h1>Happy Birthday,<br><em>Arpita.</em></h1><p>May this new chapter bring you soft mornings, loud laughter, brave dreams and a thousand reasons to feel loved.</p><div class="finale-name">MADE WITH LOVE <span>✦</span> JUST FOR YOU</div><button class="secondary-btn" id="celebrateBtn">Celebrate again ✨</button></div>
-      <canvas id="confettiCanvas"></canvas>
-    </section>
-  </main>
-  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-mark">✦</div><h3 id="modalTitle">A little note</h3><p id="modalText"></p></div></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="sky-grain"></div>
+<header class="hud"><a class="brand" href="#" aria-label="Home">SKYWORLD <span>✦</span></a><div class="hud-center"><span class="quest-label">YOUR BIRTHDAY QUEST</span><span class="quest-value" id="questValue">Explore the floating islands</span></div><div class="hud-right"><span class="gem-count">✧ <b id="gemCount">0</b> / 6</span><button id="musicBtn" class="icon-btn" aria-label="Toggle music">♫</button></div></header>
+<main>
+<section id="world" class="world-screen active">
+<div class="world-copy"><span class="world-eyebrow">A LITTLE UNIVERSE, MADE FOR ONE PERSON</span><h1>Welcome to<br><em>Arpita's Skyworld.</em></h1><p>Six little places are waiting among the clouds. Wander wherever you like. There are memories, tiny quests and surprises tucked away in this world.</p><div class="world-tip"><span class="tip-orb">✦</span><span><b>Explorer's tip</b><br>Tap the glowing portals on the island to discover what is hidden there.</span></div></div>
+<div class="island-scene" id="islandScene" aria-label="Interactive floating fantasy island">
+<div class="sun-halo"></div><div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="cloud cloud-c"></div>
+<div class="far-island far-one"><i></i></div><div class="far-island far-two"><i></i></div><div class="far-island far-three"><i></i></div>
+<div class="main-island"><div class="island-top"></div><div class="island-cliff"></div><div class="island-grass"></div><div class="river-path"></div>
+<div class="tree tree-a"><i></i></div><div class="tree tree-b"><i></i></div><div class="flower flower-a">✿</div><div class="flower flower-b">✿</div><div class="flower flower-c">✿</div><div class="flower flower-d">✿</div><div class="tiny-house"><i></i></div><div class="crystal-tower"><i></i></div>
+<button class="portal portal-meadow" data-place="meadow"><span>✧</span><small>STAR MEADOW</small></button>
+<button class="portal portal-grove" data-place="grove"><span>♡</span><small>MEMORY GROVE</small></button>
+<button class="portal portal-ruins" data-place="ruins"><span>⌘</span><small>PUZZLE RUINS</small></button>
+<button class="portal portal-tower" data-place="tower"><span>✦</span><small>WISH TOWER</small></button>
+<button class="portal portal-garden" data-place="garden"><span>✉</span><small>LETTER GARDEN</small></button>
+<button class="portal portal-castle" data-place="castle"><span>♕</span><small>BIRTHDAY CASTLE</small></button>
+</div><div class="island-shadow"></div><div class="floating-spark spark-a">✦</div><div class="floating-spark spark-b">✧</div><div class="floating-spark spark-c">✦</div>
+</div>
+<div class="world-bottom"><span>✦  EXPLORE AT YOUR OWN PACE</span><span id="worldHint">6 portals · 6 surprises</span></div>
+</section>
+<section class="place-screen" id="placeScreen" aria-live="polite"><button class="back-btn" id="backBtn">← Back to the island</button><div class="place-card"><div class="place-art" id="placeArt"><span id="placeSymbol">✦</span></div><div class="place-info"><span class="place-kicker" id="placeKicker">A LITTLE DISCOVERY</span><h2 id="placeTitle">Star Meadow</h2><p id="placeDescription"></p><div id="placeInteraction" class="place-interaction"></div></div></div></section>
+</main>
+<div class="modal" id="modal"><div class="modal-box"><button class="modal-x" id="modalX">×</button><div class="modal-star">✦</div><h3 id="modalTitle"></h3><p id="modalBody"></p></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
